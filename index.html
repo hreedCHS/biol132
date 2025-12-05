@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biol 132 - Mrs. Reed's Modern Homepage</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        // Tailwind Configuration (Optional: To customize colors, etc.)
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'bio-dark': '#004d40',  // Dark Teal
+                        'bio-medium': '#00796b', // Medium Teal
+                        'bio-light': '#e0f2f1',  // Very Light Teal
+                        'bio-accent': '#ff9800', // Orange/Amber for highlights
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <header class="bg-bio-dark text-white p-6 shadow-lg">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-3xl font-extrabold flex items-center">
+                <span class="text-bio-accent mr-3 text-4xl">🔬</span> Biology 132
+            </h1>
+            <p class="hidden sm:block text-lg italic">Welcome to Mrs. Reed's Course Homepage</p>
+            
+            <button id="menu-button" class="sm:hidden p-2 rounded-md hover:bg-bio-medium focus:outline-none focus:ring-2 focus:ring-white">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <nav class="bg-bio-medium shadow-md">
+        <div id="nav-menu" class="container mx-auto flex-col sm:flex-row sm:flex justify-center transition-all duration-300 ease-in-out hidden sm:flex">
+            <a href="#announcements" class="text-white py-3 px-6 hover:bg-bio-dark transition duration-150 ease-in-out font-medium">📢 Announcements</a>
+            <a href="#syllabus" class="text-white py-3 px-6 hover:bg-bio-dark transition duration-150 ease-in-out font-medium">📚 Syllabus</a>
+            <a href="#schedule" class="text-white py-3 px-6 hover:bg-bio-dark transition duration-150 ease-in-out font-medium">📅 Schedule</a>
+            <a href="#contact" class="text-white py-3 px-6 hover:bg-bio-dark transition duration-150 ease-in-out font-medium">📧 Contact</a>
+        </div>
+    </nav>
+
+    <div class="container mx-auto mt-8 p-4 sm:p-6 lg:p-10 bg-white rounded-lg shadow-xl">
+
+        <section id="announcements" class="mb-10">
+            <h2 class="text-3xl font-bold text-bio-medium border-b-2 border-bio-light pb-2 mb-6">📢 Latest Announcements</h2>
+            
+            <div class="bg-yellow-50 border-l-4 border-bio-accent text-gray-700 p-4 rounded-lg shadow-sm mb-4">
+                <p class="font-semibold text-lg">Upcoming Exam Alert!</p>
+                <p>The Unit 1 Exam on **Cell Structure and Function** will be held next **Friday, December 12th**.</p>
+                <p class="text-sm italic mt-1">Review materials have been posted in the "Course Materials" folder.</p>
+            </div>
+            
+            <div class="bg-gray-100 p-4 rounded-lg shadow-sm">
+                <p class="font-semibold">Welcome Back!</p>
+                <p>Welcome to the new semester! Please take some time to review the syllabus and familiarize yourself with the course schedule.</p>
+            </div>
+        </section>
+
+        <hr class="my-10 border-gray-200">
+
+        <section id="syllabus" class="mb-10">
+            <h2 class="text-3xl font-bold text-bio-medium border-b-2 border-bio-light pb-2 mb-6">📚 Course Information & Syllabus</h2>
+            <p class="text-lg mb-4">Biol 132 is an introductory course focusing on **Cellular and Molecular Biology**.</p>
+            
+            <ul class="space-y-3 list-disc list-inside ml-4">
+                <li><strong class="text-bio-dark">Course ID:</strong> Biol 132</li>
+                <li><strong class="text-bio-dark">Instructor:</strong> Mrs. Eleanor Reed</li>
+                <li><strong class="text-bio-dark">Office Hours:</strong> <span class="bg-green-100 px-2 py-0.5 rounded-full text-green-700">Tuesdays & Thursdays, 3:00 PM - 4:00 PM (Room 204)</span></li>
+                <li>
+                    <a href="syllabus.pdf" target="_blank" class="text-blue-600 hover:text-blue-800 font-semibold underline transition duration-150 ease-in-out">
+                        Download the Full Course Syllabus (PDF)
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+        <hr class="my-10 border-gray-200">
+
+        <section id="schedule" class="mb-10">
+            <h2 class="text-3xl font-bold text-bio-medium border-b-2 border-bio-light pb-2 mb-6">📅 Weekly Schedule & Topics</h2>
+            
+            <div class="overflow-x-auto shadow-md rounded-lg">
+                <table class="min-w-full divide-y divide-gray-200">
+                    <thead class="bg-bio-medium text-white">
+                        <tr>
+                            <th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider">Week</th>
+                            <th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider">Date</th>
+                            <th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider">Topic</th>
+                            <th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider">Assignments Due</th>
+                        </tr>
+                    </thead>
+                    <tbody class="bg-white divide-y divide-gray-200">
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-6 py-4 whitespace-nowrap font-medium text-bio-dark">1</td>
+                            <td class="px-6 py-4 whitespace-nowrap">Dec 5 - Dec 9</td>
+                            <td class="px-6 py-4 whitespace-nowrap">Introduction to Biology, Scientific Method</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-green-600">Syllabus Quiz</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50 bg-gray-50">
+                            <td class="px-6 py-4 whitespace-nowrap font-medium text-bio-dark">2</td>
+                            <td class="px-6 py-4 whitespace-nowrap">Dec 12 - Dec 16</td>
+                            <td class="px-6 py-4 whitespace-nowrap font-bold">Cell Structure and Organelles</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-red-600">Cell Diagram Labeling + **UNIT 1 EXAM**</td>
+                        </tr>
+                        </tbody>
+                </table>
+            </div>
+
+            <p class="mt-4">
+                <a href="full_calendar.html" class="text-bio-medium hover:text-bio-dark font-semibold transition duration-150 ease-in-out">
+                    <svg class="w-4 h-4 inline mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                    View Full Course Calendar
+                </a>
+            </p>
+        </section>
+
+        <hr class="my-10 border-gray-200">
+
+        <section id="contact">
+            <h2 class="text-3xl font-bold text-bio-medium border-b-2 border-bio-light pb-2 mb-6">📧 Contact Mrs. Reed</h2>
+            <p class="text-lg mb-4">The best way to contact me is via email. I generally respond within one business day.</p>
+            
+            <div class="bg-bio-light p-6 rounded-lg">
+                <p class="mb-2"><strong>Email:</strong> <a href="mailto:ereed@schoolname.edu" class="text-blue-700 hover:text-blue-900 font-medium underline">ereed@schoolname.edu</a></p>
+                <p><strong>Classroom:</strong> Room 204</p>
+            </div>
+        </section>
+        
+    </div>
+
+    <footer class="text-center p-4 mt-8 bg-gray-200 text-sm text-gray-600 border-t-4 border-bio-light">
+        &copy; 2025 Mrs. Reed's Biology 132 Course | Designed with Tailwind CSS | Last Updated: December 5, 2025
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const menuButton = document.getElementById('menu-button');
+            const navMenu = document.getElementById('nav-menu');
+
+            // Toggle the visibility of the navigation menu on small screens
+            menuButton.addEventListener('click', () => {
+                navMenu.classList.toggle('hidden');
+                navMenu.classList.toggle('flex-col'); // Ensures it stacks vertically when visible
+            });
+
+            // Optional: Close the menu when a link is clicked (useful for single-page sites)
+            const navLinks = navMenu.querySelectorAll('a');
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if (window.innerWidth < 640) { // 640px is Tailwind's default 'sm' breakpoint
+                        navMenu.classList.add('hidden');
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
